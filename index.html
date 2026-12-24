@@ -19,7 +19,7 @@ footer{padding:24px 0 34px;color:var(--muted);font-size:12px;text-align:center}b
 </head>
 <body>
 <header><div class="wrap">
- <div class="top"><div class="brand">বাংলা <span>Smart Tools</span></div><div class="top-actions"><button class="ghost" id="langBtn">English</button><button class="ghost" id="themeBtn" aria-label="থিম বদলান">☾</button></div></div>
+ <div class="top"><div class="brand">বাংলা <span>Smart Tools</span></div><div class="top-actions"><button class="ghost" id="themeBtn" aria-label="থিম বদলান">☾</button></div></div>
  <div class="hero"><div class="eyebrow">FREE • SIMPLE • NO API</div><h1>আপনার দরকারি হিসাব,<br>এখন এক জায়গায়।</h1><p>দ্রুত, সহজ ও নির্ভুল হিসাব করুন। কোনো অ্যাকাউন্ট বা API প্রয়োজন নেই।</p><input class="search" id="search" placeholder="ক্যালকুলেটর খুঁজুন... যেমন বয়স, জমি, যাকাত"></div>
 </div></header>
 <main class="wrap">
@@ -72,7 +72,7 @@ function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','
 document.querySelectorAll('.tool-card').forEach(b=>b.onclick=()=>show(b.dataset.tool));
 $('#search').addEventListener('input',e=>{let q=e.target.value.trim().toLowerCase();document.querySelectorAll('.tool-card').forEach(b=>b.hidden=!b.innerText.toLowerCase().includes(q))});
 $('#themeBtn').onclick=()=>{document.body.classList.toggle('dark');$('#themeBtn').textContent=document.body.classList.contains('dark')?'☀':'☾'};
-$('#langBtn').onclick=()=>{english=!english;$('#langBtn').textContent=english?'বাংলা':'English';alert(english?'The calculator interface is currently Bengali-first. English labels will be added in a later update.':'বাংলা ইন্টারফেসে ফিরে এসেছেন।')};
+
 $('#year').textContent=new Date().getFullYear();show('basic');
 </script>
 </body></html>
